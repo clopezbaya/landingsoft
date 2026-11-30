@@ -1,0 +1,155 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" font-family="Inter, Segoe UI, Arial, sans-serif">
+  <defs>
+    <linearGradient id="emerBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e2536"/>
+      <stop offset="55%" stop-color="#0f131d"/>
+      <stop offset="100%" stop-color="#090b10"/>
+    </linearGradient>
+    <linearGradient id="emerAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#CD0B5C"/>
+      <stop offset="100%" stop-color="#E8126F"/>
+    </linearGradient>
+    <linearGradient id="emerHeroGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2b1224"/>
+      <stop offset="100%" stop-color="#121826"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="800" rx="16" fill="url(#emerBg)"/>
+
+  <!-- Browser Chrome -->
+  <rect x="0" y="0" width="1200" height="52" rx="16" fill="#07090d"/>
+  <rect x="0" y="36" width="1200" height="16" fill="#07090d"/>
+  <circle cx="30" cy="26" r="7" fill="#EF4444"/>
+  <circle cx="54" cy="26" r="7" fill="#F59E0B"/>
+  <circle cx="78" cy="26" r="7" fill="#10B981"/>
+  <rect x="330" y="12" width="540" height="28" rx="14" fill="#141926" stroke="#263047" stroke-width="1"/>
+  <circle cx="352" cy="26" r="4" fill="#10B981"/>
+  <text x="600" y="31" text-anchor="middle" fill="#cbd5e1" font-size="13" font-weight="600">https://academiaemer.com</text>
+  <rect x="1032" y="13" width="142" height="26" rx="13" fill="#064e3b" stroke="#10B981" stroke-width="1"/>
+  <circle cx="1050" cy="26" r="4" fill="#34d399"/>
+  <text x="1111" y="30" text-anchor="middle" fill="#6ee7b7" font-size="11" font-weight="700" letter-spacing="0.8">EN PRODUCCIÓN</text>
+
+  <!-- App Navbar -->
+  <rect x="28" y="68" width="1144" height="68" rx="14" fill="#111623" stroke="#262f45" stroke-width="1"/>
+  <rect x="48" y="84" width="36" height="36" rx="10" fill="url(#emerAccent)"/>
+  <path d="M56 102 L62 102 L65 92 L69 112 L73 98 L76 102 L80 102" fill="none" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="98" y="100" fill="#ffffff" font-size="17" font-weight="700">ACADEMIA EM-ER</text>
+  <text x="98" y="116" fill="#94a3b8" font-size="11">Medicina de Emergencias y Cuidados Críticos</text>
+
+  <text x="480" y="107" fill="#ffffff" font-size="13" font-weight="600">Catálogo de Cursos</text>
+  <text x="635" y="107" fill="#94a3b8" font-size="13" font-weight="500">Aula Virtual</text>
+  <text x="745" y="107" fill="#94a3b8" font-size="13" font-weight="500">Blog Médico</text>
+  <rect x="930" y="85" width="106" height="34" rx="8" fill="#1c2438" stroke="#2f3b57" stroke-width="1"/>
+  <text x="983" y="107" text-anchor="middle" fill="#e2e8f0" font-size="12" font-weight="600">Panel RBAC</text>
+  <rect x="1048" y="85" width="104" height="34" rx="8" fill="url(#emerAccent)"/>
+  <text x="1100" y="107" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="700">Mi Aula</text>
+
+  <!-- Main Left: Active Course & Zoom Player -->
+  <rect x="28" y="156" width="748" height="416" rx="16" fill="#131927" stroke="#252f47" stroke-width="1"/>
+  <!-- Video / Zoom Stage -->
+  <rect x="48" y="176" width="708" height="252" rx="12" fill="url(#emerHeroGrad)" stroke="#3b1b32" stroke-width="1"/>
+  <!-- ECG decorative pulse -->
+  <path d="M68 302 L220 302 L245 256 L268 346 L292 228 L314 330 L336 286 L360 302 L736 302" fill="none" stroke="#CD0B5C" stroke-width="2.5" opacity="0.45"/>
+
+  <!-- Live badge -->
+  <rect x="68" y="196" width="166" height="28" rx="14" fill="#CD0B5C"/>
+  <circle cx="84" cy="210" r="4" fill="#ffffff"/>
+  <text x="96" y="214" fill="#ffffff" font-size="11" font-weight="700">EN VIVO · ZOOM WEB SDK</text>
+
+  <rect x="614" y="196" width="122" height="28" rx="14" fill="#0f172a" stroke="#334155" stroke-width="1"/>
+  <text x="675" y="214" text-anchor="middle" fill="#e2e8f0" font-size="11" font-weight="600">JWT HS256</text>
+
+  <text x="68" y="264" fill="#ffffff" font-size="23" font-weight="700">Soporte Vital Cardiovascular Avanzado (ACLS)</text>
+  <text x="68" y="290" fill="#cbd5e1" font-size="13">Sesión clínica interactiva · Manejo de vía aérea y protocolos de reanimación</text>
+
+  <!-- Player controls bar -->
+  <rect x="68" y="368" width="668" height="42" rx="10" fill="#0a0e17" opacity="0.92" stroke="#26314a" stroke-width="1"/>
+  <circle cx="96" cy="389" r="12" fill="url(#emerAccent)"/>
+  <polygon points="93,383 93,395 103,389" fill="#ffffff"/>
+  <text x="122" y="393" fill="#e2e8f0" font-size="12" font-weight="600">Sala Integrada · Docente Conectado</text>
+  <rect x="520" y="378" width="96" height="22" rx="6" fill="#1e293b"/>
+  <text x="568" y="393" text-anchor="middle" fill="#94a3b8" font-size="11">Material PDF</text>
+  <rect x="626" y="378" width="96" height="22" rx="6" fill="#10B981" opacity="0.2" stroke="#10B981" stroke-width="1"/>
+  <text x="674" y="393" text-anchor="middle" fill="#6ee7b7" font-size="11" font-weight="600">Asistencia OK</text>
+
+  <!-- Course Progress & Curriculum Bar -->
+  <text x="48" y="462" fill="#f8fafc" font-size="15" font-weight="700">Progreso del Curso</text>
+  <text x="756" y="462" text-anchor="end" fill="#f472b6" font-size="15" font-weight="700">68%</text>
+  <rect x="48" y="476" width="708" height="10" rx="5" fill="#1e293b"/>
+  <rect x="48" y="476" width="481" height="10" rx="5" fill="url(#emerAccent)"/>
+
+  <!-- 3 Curriculum Cards -->
+  <rect x="48" y="504" width="224" height="50" rx="10" fill="#192133" stroke="#27324b" stroke-width="1"/>
+  <text x="64" y="526" fill="#ffffff" font-size="12" font-weight="700">Módulo 1 · Electrocardiografía</text>
+  <text x="64" y="543" fill="#34d399" font-size="11">Completado · 95/100 pts</text>
+
+  <rect x="290" y="504" width="224" height="50" rx="10" fill="#192133" stroke="#CD0B5C" stroke-width="1"/>
+  <text x="306" y="526" fill="#ffffff" font-size="12" font-weight="700">Módulo 2 · Algoritmos ACLS</text>
+  <text x="306" y="543" fill="#f472b6" font-size="11">En curso · Clase en vivo</text>
+
+  <rect x="532" y="504" width="224" height="50" rx="10" fill="#192133" stroke="#27324b" stroke-width="1"/>
+  <text x="548" y="526" fill="#ffffff" font-size="12" font-weight="700">Módulo 3 · Casos Clínicos</text>
+  <text x="548" y="543" fill="#94a3b8" font-size="11">Evaluación + Certificado</text>
+
+  <!-- Right Column: Platform Management Cards -->
+  <rect x="796" y="156" width="376" height="196" rx="16" fill="#131927" stroke="#252f47" stroke-width="1"/>
+  <text x="820" y="190" fill="#ffffff" font-size="15" font-weight="700">Gestión Académica y Pagos</text>
+  <text x="820" y="210" fill="#94a3b8" font-size="12">Validación QR / Inscripciones · Prisma + PostgreSQL</text>
+
+  <rect x="820" y="230" width="328" height="48" rx="10" fill="#192133" stroke="#27324b" stroke-width="1"/>
+  <circle cx="842" cy="254" r="6" fill="#10B981"/>
+  <text x="860" y="250" fill="#f8fafc" font-size="12" font-weight="600">Inscripción Aprobada · Curso ACLS</text>
+  <text x="860" y="266" fill="#94a3b8" font-size="11">Comprobante QR validado · Acceso activo</text>
+
+  <rect x="820" y="288" width="328" height="48" rx="10" fill="#192133" stroke="#27324b" stroke-width="1"/>
+  <circle cx="842" cy="312" r="6" fill="#CD0B5C"/>
+  <text x="860" y="308" fill="#f8fafc" font-size="12" font-weight="600">Certificado Digital con Verificación</text>
+  <text x="860" y="324" fill="#94a3b8" font-size="11">Generación PDF + código único</text>
+
+  <rect x="796" y="372" width="376" height="200" rx="16" fill="#131927" stroke="#252f47" stroke-width="1"/>
+  <text x="820" y="406" fill="#ffffff" font-size="15" font-weight="700">Panel Multi-Rol (RBAC)</text>
+  <text x="820" y="426" fill="#94a3b8" font-size="12">Arquitectura segura para toda la academia</text>
+
+  <rect x="820" y="446" width="156" height="50" rx="10" fill="#192133" stroke="#27324b" stroke-width="1"/>
+  <text x="836" y="468" fill="#f472b6" font-size="12" font-weight="700">Administrador</text>
+  <text x="836" y="484" fill="#94a3b8" font-size="11">Cursos, pagos y blog</text>
+
+  <rect x="992" y="446" width="156" height="50" rx="10" fill="#192133" stroke="#27324b" stroke-width="1"/>
+  <text x="1008" y="468" fill="#60a5fa" font-size="12" font-weight="700">Docente</text>
+  <text x="1008" y="484" fill="#94a3b8" font-size="11">Zoom, tareas y notas</text>
+
+  <rect x="820" y="508" width="328" height="46" rx="10" fill="#192133" stroke="#27324b" stroke-width="1"/>
+  <text x="836" y="528" fill="#34d399" font-size="12" font-weight="700">Estudiante · Aula Virtual y Recursos</text>
+  <text x="836" y="544" fill="#94a3b8" font-size="11">Sesiones persistentes, PDF y videos en línea</text>
+
+  <!-- Bottom Metrics Strip -->
+  <rect x="28" y="592" width="272" height="176" rx="16" fill="#131927" stroke="#252f47" stroke-width="1"/>
+  <text x="52" y="628" fill="#94a3b8" font-size="12" font-weight="600">ARQUITECTURA</text>
+  <text x="52" y="666" fill="#ffffff" font-size="24" font-weight="700">Full-Stack</text>
+  <text x="52" y="694" fill="#cbd5e1" font-size="13">React 19 + Node.js + Express</text>
+  <text x="52" y="720" fill="#6ee7b7" font-size="12" font-weight="600">Despliegue CI/CD en VPS</text>
+  <text x="52" y="742" fill="#94a3b8" font-size="11">GitHub Actions + Nginx + PM2</text>
+
+  <rect x="320" y="592" width="272" height="176" rx="16" fill="#131927" stroke="#252f47" stroke-width="1"/>
+  <text x="344" y="628" fill="#94a3b8" font-size="12" font-weight="600">BASE DE DATOS</text>
+  <text x="344" y="666" fill="#ffffff" font-size="24" font-weight="700">PostgreSQL</text>
+  <text x="344" y="694" fill="#cbd5e1" font-size="13">Prisma ORM · Modelos RBAC</text>
+  <text x="344" y="720" fill="#f472b6" font-size="12" font-weight="600">Cursos, Inscripciones y Blog</text>
+  <text x="344" y="742" fill="#94a3b8" font-size="11">Migraciones incrementales seguras</text>
+
+  <rect x="612" y="592" width="272" height="176" rx="16" fill="#131927" stroke="#252f47" stroke-width="1"/>
+  <text x="636" y="628" fill="#94a3b8" font-size="12" font-weight="600">CLASES EN VIVO</text>
+  <text x="636" y="666" fill="#ffffff" font-size="24" font-weight="700">Zoom SDK</text>
+  <text x="636" y="694" fill="#cbd5e1" font-size="13">Transmisión incrustada</text>
+  <text x="636" y="720" fill="#60a5fa" font-size="12" font-weight="600">Firmas seguras JWT HS256</text>
+  <text x="636" y="742" fill="#94a3b8" font-size="11">Invitados y grabaciones</text>
+
+  <rect x="904" y="592" width="268" height="176" rx="16" fill="#131927" stroke="#252f47" stroke-width="1"/>
+  <text x="928" y="628" fill="#94a3b8" font-size="12" font-weight="600">ESTADO ACTUAL</text>
+  <text x="928" y="666" fill="#34d399" font-size="24" font-weight="700">En Línea</text>
+  <text x="928" y="694" fill="#cbd5e1" font-size="13">academiaemer.com</text>
+  <text x="928" y="720" fill="#e2e8f0" font-size="12" font-weight="600">Comercio Aliado Activo</text>
+  <text x="928" y="742" fill="#94a3b8" font-size="11">Operando con alumnos reales</text>
+</svg>

@@ -62,7 +62,8 @@
                     <ul class="nav-links">
                         <li><a href="#services">Qué Hacemos</a></li>
                         <li><a href="#process">Cómo Trabajamos</a></li>
-                        <li><a href="#portfolio">Proyectos</a></li>
+                        <li><a href="#allies">Comercios Aliados</a></li>
+                        <li><a href="#portfolio">Soluciones</a></li>
                         <li><a href="#about">Sobre Nosotros</a></li>
                         <li>
                             <a
@@ -94,9 +95,9 @@
                             >Hablemos de tu proyecto</a
                         >
                         <a
-                            href="#services"
+                            href="#allies"
                             class="cta-button secondary"
-                            >Ver soluciones</a
+                            >Ver comercios aliados</a
                         >
                     </div>
                 </div>
@@ -164,13 +165,149 @@
                 </div>
             </section>
 
+            <!-- Comercios Aliados y Muestras de Trabajo Section -->
+            <section
+                id="allies"
+                class="allies-section"
+            >
+                <div class="container">
+                    <h2>Comercios Aliados y Muestras de Trabajo</h2>
+                    <p class="section-intro">
+                        Plataformas reales desarrolladas por Innovexo Labs: soluciones en producción operando con usuarios reales y sistemas de muestra con inteligencia artificial aplicada.
+                    </p>
+
+                    <div class="allies-strip">
+                        <a
+                            href="https://academiaemer.com"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="ally-pill"
+                        >
+                            <img
+                                src="assets/emer-logo.svg"
+                                alt="Logo de Academia EM-ER"
+                                class="ally-pill-logo"
+                            />
+                            <div class="ally-pill-info">
+                                <span class="ally-pill-name">Academia EM-ER</span>
+                                <span class="ally-pill-meta">academiaemer.com</span>
+                            </div>
+                            <span class="status-badge status-live">
+                                <span class="live-dot"></span>En Producción
+                            </span>
+                        </a>
+
+                        <a
+                            href="#proyecto-ayuda-escolar"
+                            class="ally-pill"
+                        >
+                            <div class="ally-pill-icon" aria-hidden="true">AE</div>
+                            <div class="ally-pill-info">
+                                <span class="ally-pill-name">AyudaEscolar IA</span>
+                                <span class="ally-pill-meta">Lectoescritura + Gemini MCP</span>
+                            </div>
+                            <span class="status-badge status-sample">Muestra</span>
+                        </a>
+                    </div>
+
+                    <div class="portfolio-grid">
+                        <article
+                            id="proyecto-emer"
+                            class="portfolio-card featured-ally-card"
+                        >
+                            <figure class="portfolio-image">
+                                <img
+                                    src="assets/academia-emer-preview.svg"
+                                    alt="Vista previa de la plataforma LMS Academia EM-ER en producción"
+                                />
+                            </figure>
+                            <div class="portfolio-content">
+                                <div class="project-badges">
+                                    <span class="status-badge status-live">
+                                        <span class="live-dot"></span>En Producción
+                                    </span>
+                                    <span class="category-badge">Comercio Aliado · EdTech Médico</span>
+                                </div>
+                                <h3>Academia EM-ER — Plataforma LMS Médica</h3>
+                                <p>
+                                    <strong>Proyecto:</strong> Plataforma web de capacitación continua en medicina de emergencias y cuidados críticos, actualmente en producción y operando en línea.
+                                </p>
+                                <p>
+                                    <strong>Solución:</strong> Sistema integral con control de acceso por roles (Administrador, Docente y Estudiante), aulas virtuales con Zoom Web SDK incrustado, gestión de tareas clínicas, validación de inscripciones por QR, blog médico y emisión de certificados.
+                                </p>
+                                <div class="technologies">
+                                    <span>React</span>
+                                    <span>Node.js / Express</span>
+                                    <span>PostgreSQL</span>
+                                    <span>Prisma ORM</span>
+                                    <span>Zoom Web SDK</span>
+                                    <span>CI/CD</span>
+                                </div>
+                                <div class="project-actions">
+                                    <a
+                                        href="https://academiaemer.com"
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                        class="cta-button project-cta"
+                                        >Visitar academiaemer.com ↗</a
+                                    >
+                                </div>
+                            </div>
+                        </article>
+
+                        <article
+                            id="proyecto-ayuda-escolar"
+                            class="portfolio-card featured-ally-card"
+                        >
+                            <figure class="portfolio-image">
+                                <img
+                                    src="assets/ayuda-escolar-preview.svg"
+                                    alt="Vista previa del Sistema AyudaEscolar IA con mapa de aprendizaje y semáforo pedagógico"
+                                />
+                            </figure>
+                            <div class="portfolio-content">
+                                <div class="project-badges">
+                                    <span class="status-badge status-sample">Muestra de Trabajo</span>
+                                    <span class="category-badge">EdTech &amp; IA Adaptativa (MCP)</span>
+                                </div>
+                                <h3>AyudaEscolar IA — Lectoescritura Adaptativa</h3>
+                                <p>
+                                    <strong>Proyecto:</strong> Sistema web interactivo de muestra diseñado para el fortalecimiento de la lectoescritura en 4to de primaria con seguimiento psicopedagógico.
+                                </p>
+                                <p>
+                                    <strong>Solución:</strong> Mapa gamificado de 5 niveles progresivos, aula virtual con distribución Drag &amp; Drop de asientos, semáforo pedagógico por estudiante, evaluación automática de redacciones con Google Gemini (protocolo MCP) y exportación de reportes a Word y PDF.
+                                </p>
+                                <div class="technologies">
+                                    <span>React</span>
+                                    <span>Tailwind CSS</span>
+                                    <span>Node.js / Express</span>
+                                    <span>PostgreSQL</span>
+                                    <span>Google Gemini (MCP)</span>
+                                    <span>JWT</span>
+                                </div>
+                                <div class="project-actions">
+                                    <a
+                                        href="#contact"
+                                        class="cta-button secondary project-cta"
+                                        >Solicitar demostración</a
+                                    >
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
             <!-- Proyectos Destacados Section -->
             <section
                 id="portfolio"
                 class="portfolio-section"
             >
                 <div class="container">
-                    <h2>Proyectos Destacados</h2>
+                    <h2>Soluciones y Capacidades a Medida</h2>
+                    <p class="section-intro">
+                        Además de nuestros comercios aliados, diseñamos plataformas modulares adaptadas a los flujos operativos de cada empresa.
+                    </p>
                     <div class="portfolio-grid">
                         <div class="portfolio-card">
                             <figure class="portfolio-image">

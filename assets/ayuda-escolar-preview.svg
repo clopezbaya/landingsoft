@@ -1,0 +1,171 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" font-family="Inter, Segoe UI, Arial, sans-serif">
+  <defs>
+    <linearGradient id="aeBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f0f9ff"/>
+      <stop offset="100%" stop-color="#e0f2fe"/>
+    </linearGradient>
+    <linearGradient id="aeHeader" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1d4ed8"/>
+      <stop offset="100%" stop-color="#4f46e5"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="800" rx="16" fill="url(#aeBg)"/>
+
+  <!-- Window Chrome -->
+  <rect x="0" y="0" width="1200" height="52" rx="16" fill="#0f172a"/>
+  <rect x="0" y="36" width="1200" height="16" fill="#0f172a"/>
+  <circle cx="30" cy="26" r="7" fill="#EF4444"/>
+  <circle cx="54" cy="26" r="7" fill="#F59E0B"/>
+  <circle cx="78" cy="26" r="7" fill="#10B981"/>
+  <rect x="340" y="12" width="520" height="28" rx="14" fill="#1e293b"/>
+  <text x="600" y="31" text-anchor="middle" fill="#e2e8f0" font-size="13" font-weight="600">AyudaEscolar IA · Plataforma de Lectoescritura (4to de Primaria)</text>
+  <rect x="1028" y="13" width="146" height="26" rx="13" fill="#1e3a8a" stroke="#60a5fa" stroke-width="1"/>
+  <text x="1101" y="30" text-anchor="middle" fill="#93c5fd" font-size="11" font-weight="700" letter-spacing="0.8">PROYECTO MUESTRA</text>
+
+  <!-- App Header -->
+  <rect x="28" y="68" width="1144" height="68" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+  <rect x="48" y="84" width="36" height="36" rx="10" fill="url(#aeHeader)"/>
+  <text x="66" y="108" text-anchor="middle" fill="#ffffff" font-size="16" font-weight="800">AE</text>
+  <text x="98" y="100" fill="#0f172a" font-size="17" font-weight="700">AyudaEscolar IA</text>
+  <text x="98" y="116" fill="#64748b" font-size="11">Gamificación Escolar + Motor Psicopedagógico Gemini (MCP)</text>
+
+  <rect x="756" y="86" width="132" height="32" rx="8" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1"/>
+  <text x="822" y="106" text-anchor="middle" fill="#1d4ed8" font-size="12" font-weight="700">Mapa de Niveles</text>
+
+  <rect x="898" y="86" width="128" height="32" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="962" y="106" text-anchor="middle" fill="#334155" font-size="12" font-weight="600">Aula Drag &amp; Drop</text>
+
+  <rect x="1036" y="86" width="116" height="32" rx="8" fill="#fef3c7" stroke="#fcd34d" stroke-width="1"/>
+  <text x="1094" y="106" text-anchor="middle" fill="#b45309" font-size="12" font-weight="700">IA Gemini MCP</text>
+
+  <!-- Left Panel: Mapa de Aprendizaje (5 Niveles) -->
+  <rect x="28" y="156" width="600" height="436" rx="16" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="52" y="192" fill="#0f172a" font-size="17" font-weight="700">Mapa de Aprendizaje Progresivo (5 Niveles)</text>
+  <text x="52" y="212" fill="#64748b" font-size="12">Cada nivel integra 2 subniveles interactivos con desbloqueo automático</text>
+
+  <!-- Level 1 -->
+  <rect x="52" y="232" width="552" height="60" rx="12" fill="#eef2ff" stroke="#818cf8" stroke-width="1.5"/>
+  <circle cx="84" cy="262" r="16" fill="#4f46e5"/>
+  <text x="84" y="267" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="700">1</text>
+  <text x="114" y="256" fill="#1e1b4b" font-size="14" font-weight="700">Letras Mágicas</text>
+  <text x="114" y="274" fill="#475569" font-size="12">Corrector Sí/No y Letra Perdida · Lectura</text>
+  <rect x="492" y="248" width="96" height="28" rx="14" fill="#dcfce7"/>
+  <text x="540" y="266" text-anchor="middle" fill="#15803d" font-size="11" font-weight="700">Completado</text>
+
+  <!-- Level 2 -->
+  <rect x="52" y="302" width="552" height="60" rx="12" fill="#eff6ff" stroke="#60a5fa" stroke-width="1.5"/>
+  <circle cx="84" cy="332" r="16" fill="#2563eb"/>
+  <text x="84" y="337" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="700">2</text>
+  <text x="114" y="326" fill="#1e3a8a" font-size="14" font-weight="700">Sílabas y Saltos</text>
+  <text x="114" y="344" fill="#475569" font-size="12">Separación de sonidos y formación silábica</text>
+  <rect x="492" y="318" width="96" height="28" rx="14" fill="#dcfce7"/>
+  <text x="540" y="336" text-anchor="middle" fill="#15803d" font-size="11" font-weight="700">Completado</text>
+
+  <!-- Level 3 -->
+  <rect x="52" y="372" width="552" height="60" rx="12" fill="#faf5ff" stroke="#c084fc" stroke-width="1.5"/>
+  <circle cx="84" cy="402" r="16" fill="#9333ea"/>
+  <text x="84" y="407" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="700">3</text>
+  <text x="114" y="396" fill="#581c87" font-size="14" font-weight="700">Constructor de Oraciones</text>
+  <text x="114" y="414" fill="#475569" font-size="12">Ordenamiento sintáctico y coherencia</text>
+  <rect x="492" y="388" width="96" height="28" rx="14" fill="#dbeafe"/>
+  <text x="540" y="406" text-anchor="middle" fill="#1d4ed8" font-size="11" font-weight="700">En Progreso</text>
+
+  <!-- Level 4 -->
+  <rect x="52" y="442" width="552" height="60" rx="12" fill="#fdf2f8" stroke="#f472b6" stroke-width="1.5"/>
+  <circle cx="84" cy="472" r="16" fill="#db2777"/>
+  <text x="84" y="477" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="700">4</text>
+  <text x="114" y="466" fill="#831843" font-size="14" font-weight="700">Secuencias Lógicas</text>
+  <text x="114" y="484" fill="#475569" font-size="12">Comprensión narrativa y orden cronológico</text>
+  <rect x="492" y="458" width="96" height="28" rx="14" fill="#f1f5f9"/>
+  <text x="540" y="476" text-anchor="middle" fill="#475569" font-size="11" font-weight="700">Desbloqueable</text>
+
+  <!-- Level 5 -->
+  <rect x="52" y="512" width="552" height="62" rx="12" fill="#fffbeb" stroke="#f59e0b" stroke-width="1.5"/>
+  <circle cx="84" cy="543" r="16" fill="#d97706"/>
+  <text x="84" y="548" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="700">5</text>
+  <text x="114" y="537" fill="#78350f" font-size="14" font-weight="700">Escritor Mágico · Evaluado por IA</text>
+  <text x="114" y="555" fill="#92400e" font-size="12">Redacción creativa analizada por Google Gemini (MCP)</text>
+  <rect x="492" y="529" width="96" height="28" rx="14" fill="#fef3c7"/>
+  <text x="540" y="547" text-anchor="middle" fill="#b45309" font-size="11" font-weight="700">Motor IA</text>
+
+  <!-- Right Panel Top: Aula Virtual + Semáforo -->
+  <rect x="648" y="156" width="524" height="236" rx="16" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="672" y="190" fill="#0f172a" font-size="16" font-weight="700">Aula Virtual Interactiva (Drag &amp; Drop)</text>
+  <text x="672" y="210" fill="#64748b" font-size="12">Distribución de asientos + Semáforo Pedagógico en tiempo real</text>
+
+  <!-- 6 Student Desks -->
+  <rect x="672" y="228" width="150" height="68" rx="10" fill="#f0fdf4" stroke="#22c55e" stroke-width="1.5"/>
+  <circle cx="692" cy="248" r="6" fill="#16a34a"/>
+  <text x="706" y="252" fill="#0f172a" font-size="12" font-weight="700">Juan Pérez</text>
+  <text x="688" y="272" fill="#15803d" font-size="11" font-weight="600">Semáforo: Verde</text>
+  <text x="688" y="286" fill="#64748b" font-size="10">Regular · Nivel 3</text>
+
+  <rect x="836" y="228" width="150" height="68" rx="10" fill="#fffbeb" stroke="#f59e0b" stroke-width="1.5"/>
+  <circle cx="856" cy="248" r="6" fill="#d97706"/>
+  <text x="870" y="252" fill="#0f172a" font-size="12" font-weight="700">Lucía Gómez</text>
+  <text x="852" y="272" fill="#b45309" font-size="11" font-weight="600">Semáforo: Amarillo</text>
+  <text x="852" y="286" fill="#64748b" font-size="10">Refuerzo Escritura</text>
+
+  <rect x="1000" y="228" width="150" height="68" rx="10" fill="#fef2f2" stroke="#ef4444" stroke-width="1.5"/>
+  <circle cx="1020" cy="248" r="6" fill="#dc2626"/>
+  <text x="1034" y="252" fill="#0f172a" font-size="12" font-weight="700">Mateo Ruiz</text>
+  <text x="1016" y="272" fill="#b91c1c" font-size="11" font-weight="600">Semáforo: Rojo</text>
+  <text x="1016" y="286" fill="#64748b" font-size="10">Adaptación Signif.</text>
+
+  <rect x="672" y="308" width="150" height="68" rx="10" fill="#f0fdf4" stroke="#22c55e" stroke-width="1.5"/>
+  <circle cx="692" cy="328" r="6" fill="#16a34a"/>
+  <text x="706" y="332" fill="#0f172a" font-size="12" font-weight="700">Sofía Rojas</text>
+  <text x="688" y="352" fill="#15803d" font-size="11" font-weight="600">Semáforo: Verde</text>
+  <text x="688" y="366" fill="#64748b" font-size="10">Regular · Nivel 5</text>
+
+  <rect x="836" y="308" width="150" height="68" rx="10" fill="#f0fdf4" stroke="#22c55e" stroke-width="1.5"/>
+  <circle cx="856" cy="328" r="6" fill="#16a34a"/>
+  <text x="870" y="332" fill="#0f172a" font-size="12" font-weight="700">Diego Arce</text>
+  <text x="852" y="352" fill="#15803d" font-size="11" font-weight="600">Semáforo: Verde</text>
+  <text x="852" y="366" fill="#64748b" font-size="10">Regular · Nivel 4</text>
+
+  <rect x="1000" y="308" width="150" height="68" rx="10" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <text x="1075" y="338" text-anchor="middle" fill="#64748b" font-size="12" font-weight="600">Mesa Disponible</text>
+  <text x="1075" y="356" text-anchor="middle" fill="#94a3b8" font-size="11">Arrastrar alumno</text>
+
+  <!-- Right Panel Bottom: IA Gemini Evaluation -->
+  <rect x="648" y="408" width="524" height="184" rx="16" fill="#0f172a" stroke="#1e293b" stroke-width="1"/>
+  <rect x="672" y="426" width="194" height="24" rx="12" fill="#1e3a8a"/>
+  <text x="769" y="442" text-anchor="middle" fill="#93c5fd" font-size="11" font-weight="700">MOTOR IA · GEMINI + MCP</text>
+  <text x="672" y="476" fill="#ffffff" font-size="15" font-weight="700">Evaluación Psicopedagógica Automática</text>
+  <text x="672" y="498" fill="#94a3b8" font-size="12">Rúbrica JSONB adaptada al perfil de aprendizaje del estudiante</text>
+
+  <!-- 3 Score Pills -->
+  <rect x="672" y="518" width="146" height="54" rx="10" fill="#1e293b"/>
+  <text x="688" y="538" fill="#94a3b8" font-size="11">Ortografía</text>
+  <text x="688" y="560" fill="#34d399" font-size="18" font-weight="700">92 / 100</text>
+
+  <rect x="834" y="518" width="146" height="54" rx="10" fill="#1e293b"/>
+  <text x="850" y="538" fill="#94a3b8" font-size="11">Coherencia</text>
+  <text x="850" y="560" fill="#60a5fa" font-size="18" font-weight="700">88 / 100</text>
+
+  <rect x="996" y="518" width="154" height="54" rx="10" fill="#1e293b"/>
+  <text x="1012" y="538" fill="#94a3b8" font-size="11">Creatividad</text>
+  <text x="1012" y="560" fill="#fbbf24" font-size="18" font-weight="700">95 / 100</text>
+
+  <!-- Bottom Feature Strip -->
+  <rect x="28" y="612" width="368" height="156" rx="16" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="52" y="646" fill="#2563eb" font-size="12" font-weight="700">STACK TECNOLÓGICO</text>
+  <text x="52" y="680" fill="#0f172a" font-size="22" font-weight="700">React + Node + Gemini</text>
+  <text x="52" y="708" fill="#475569" font-size="13">Tailwind CSS · Express 5 · PostgreSQL</text>
+  <text x="52" y="734" fill="#64748b" font-size="12">Autenticación JWT + Roles Docente/Alumno</text>
+
+  <rect x="416" y="612" width="368" height="156" rx="16" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="440" y="646" fill="#16a34a" font-size="12" font-weight="700">RECURSOS DEL AULA</text>
+  <text x="440" y="680" fill="#0f172a" font-size="22" font-weight="700">Inclusión Adaptativa</text>
+  <text x="440" y="708" fill="#475569" font-size="13">Rincón de Lectura · Abecedario · Sílabas</text>
+  <text x="440" y="734" fill="#64748b" font-size="12">Perfiles de dificultad y adaptaciones</text>
+
+  <rect x="804" y="612" width="368" height="156" rx="16" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="828" y="646" fill="#d97706" font-size="12" font-weight="700">REPORTES DOCENTES</text>
+  <text x="828" y="680" fill="#0f172a" font-size="22" font-weight="700">Exportación Directa</text>
+  <text x="828" y="708" fill="#475569" font-size="13">Historias creativas y métricas en Word / PDF</text>
+  <text x="828" y="734" fill="#64748b" font-size="12">Auditoría completa de evaluaciones IA</text>
+</svg>
